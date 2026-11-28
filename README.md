@@ -43,6 +43,7 @@
 - [Web Bot Auth](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/) — Cloudflare's cryptographic HTTP message signatures (IETF RFC 9421) for bot/agent identity. Ed25519 keys, `/.well-known/http-message-signatures-directory`. Production-deployed on the Verified Bots Program. [Rust](https://crates.io/crates/web-bot-auth) and [TypeScript](https://www.npmjs.com/package/web-bot-auth) libraries available.
 - [World AgentKit](https://docs.world.org/agents/agent-kit/integrate) — Extends x402 with proof-of-personhood verification for agents. Agents register on AgentBook (World Chain), verified via World App. Distinguishes human-backed agents from bots. `npm install @worldcoin/agentkit`.
 - [ANP Identity Layer](https://github.com/agent-network-protocol/agent-network-protocol) — Agent Network Protocol uses `did:wba` (DID method anchored to web domains). Decentralised agent identity without blockchain.
+- [httpsig-js](https://github.com/Kopachelli/httpsig-js) — Zero-dependency TypeScript implementation of IETF RFC 9421 HTTP Message Signatures (ECDSA P-256 + Ed25519 via WebCrypto). Runs wherever `fetch` runs: Node, Cloudflare Workers, browsers, Deno, Bun — the substrate Web Bot Auth and agent-to-agent auth drafts build on.
 
 ---
 
