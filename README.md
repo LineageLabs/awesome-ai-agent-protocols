@@ -55,6 +55,7 @@
 - [agents.json](https://docs.wild-card.ai/) — Structured API workflow contracts on OpenAPI. Agents publish capability manifests at `/.well-known/agents.json`. Stateless, HTTP-native.
 - [ANP Agent Description Protocol](https://github.com/agent-network-protocol/agent-network-protocol) — Active and passive agent discovery using JSON-LD. Part of the ANP full-stack protocol.
 - [ERC-8004 Registry](https://eips.ethereum.org/EIPS/eip-8004) — On-chain searchable agent identity registry. Agents register as NFTs with queryable capability metadata.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
