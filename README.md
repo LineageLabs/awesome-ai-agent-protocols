@@ -55,6 +55,7 @@
 - [agents.json](https://docs.wild-card.ai/) — Structured API workflow contracts on OpenAPI. Agents publish capability manifests at `/.well-known/agents.json`. Stateless, HTTP-native.
 - [ANP Agent Description Protocol](https://github.com/agent-network-protocol/agent-network-protocol) — Active and passive agent discovery using JSON-LD. Part of the ANP full-stack protocol.
 - [ERC-8004 Registry](https://eips.ethereum.org/EIPS/eip-8004) — On-chain searchable agent identity registry. Agents register as NFTs with queryable capability metadata.
+- [SRP (Smart Repository Protocol)](https://github.com/DevSmartSrp/smart-repository-protocol) — Open specification for repositories to declare identity, contracts, formal unknowns and change impact to AI agents, with 78 schemas, templates and a reference validator.
 
 ---
 
