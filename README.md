@@ -79,6 +79,7 @@
 - [ANP — Agent Network Protocol](https://github.com/agent-network-protocol/agent-network-protocol) — Full-stack decentralised agent protocol with DID identity and meta-protocol negotiation. Agents can dynamically create new communication protocols at runtime.
 - [AITP — Agent Interaction & Transaction Protocol](https://docs.near.ai/aitp/) — NEAR AI. Agent commerce and transactions with marketplace primitives. Thread-based conversations with typed message payloads.
 - [Agent Protocol](https://github.com/AI-Engineer-Foundation/agent-protocol) — AI Engineer Foundation. Minimal REST interface for agent testing and benchmarking. Simple, unopinionated.
+- [Open Legal Intake Protocol](https://github.com/olip-ai/olip) — Proposed message exchange for a person to review what an AI assistant will share with one legal professional.
 
 ---
 
